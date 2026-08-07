@@ -1,3 +1,14 @@
+"""
+File Name: validate_amfi.py
+
+Purpose:
+Validate AMFI scheme data by checking the accuracy of scheme
+codes, scheme names, and other details. This script ensures
+that the mutual fund data is consistent and ready for analysis.
+
+Author: Kolanu Sharanya Reddy
+Internship: Bluestock Fintech
+"""
 import pandas as pd
 
 # Load the datasets

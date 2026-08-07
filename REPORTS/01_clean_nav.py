@@ -1,7 +1,15 @@
+
+"""
+01_clean_nav.py
+
+Purpose:
+Clean NAV data by removing duplicates and missing values.
+
+Author: Kolanu Sharanya Reddy
+Internship: Bluestock Fintech
+"""
 import pandas as pd
 df = pd.read_csv("data/raw/02_nav_history.csv")
-print(df.head())
-print(df.info())
 df["date"] = pd.to_datetime(df["date"])
 df = df.sort_values(by=["amfi_code", "date"])
 df["nav"] = df.groupby("amfi_code")["nav"].ffill()

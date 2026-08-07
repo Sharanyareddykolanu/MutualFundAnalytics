@@ -1,3 +1,15 @@
+
+"""
+File Name: clean_transaction.py
+
+Purpose:
+Clean and preprocess the investor transaction dataset by removing
+duplicate records, handling missing values, formatting dates,
+and preparing the data for analysis and database loading.
+
+Author: Kolanu Sharanya Reddy
+Internship: Bluestock Fintech
+"""
 import pandas as pd
 
 # Load dataset

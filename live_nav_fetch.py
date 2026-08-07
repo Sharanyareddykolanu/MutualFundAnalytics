@@ -1,3 +1,15 @@
+"""
+File Name: livenav_fetch.py
+
+Purpose:
+Fetch live Net Asset Value (NAV) data for selected mutual fund schemes
+using the MFAPI (Mutual Fund API). The script retrieves the latest NAV
+information and saves it for further analysis in the Mutual Fund
+Analytics project.
+
+Author: Kolanu Sharanya Reddy
+Internship: Bluestock Fintech
+"""
 import requests
 import pandas as pd
 

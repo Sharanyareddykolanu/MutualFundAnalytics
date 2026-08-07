@@ -1,3 +1,14 @@
+
+"""
+File Name: 03_load_data.py
+
+Purpose:
+Load the cleaned datasets into the SQLite database for
+analysis and reporting.
+
+Author: Kolanu Sharanya Reddy
+Internship: Bluestock Fintech
+"""
 import pandas as pd
 from sqlalchemy import create_engine
 

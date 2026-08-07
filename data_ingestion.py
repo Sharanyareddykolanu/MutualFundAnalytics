@@ -1,3 +1,15 @@
+
+"""
+File Name: data_ingestion.py
+
+Purpose:
+Read and import raw mutual fund datasets from CSV files into the
+project. The script validates the input data and prepares it for
+cleaning, transformation, and further analysis.
+
+Author: Kolanu Sharanya Reddy
+Internship: Bluestock Fintech
+"""
 import pandas as pd
 import os
 
@@ -13,4 +25,4 @@ for file in files:
 
         print("File:", file)
         print("Shape:", df.shape)
-        print(df.head())
+        

@@ -1,3 +1,14 @@
+
+"""
+File Name: 01_clean_performance.py
+
+Purpose:
+Clean and preprocess the mutual fund performance dataset
+before analysis.
+
+Author: Kolanu Sharanya Reddy
+Internship: Bluestock Fintech
+"""
 import pandas as pd
 
 # Load dataset

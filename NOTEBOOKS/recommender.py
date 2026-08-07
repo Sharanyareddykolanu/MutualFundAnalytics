@@ -1,3 +1,14 @@
+
+"""
+File Name: recommender.py
+
+Purpose:
+Recommend suitable mutual funds based on the investor's
+risk appetite and fund performance metrics.
+
+Author: Kolanu Sharanya Reddy
+Internship: Bluestock Fintech
+"""
 import pandas as pd
 
 funds = pd.read_csv("../data/processed/clean_performance.csv")
